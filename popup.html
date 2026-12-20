@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" width="36" height="36">
+    <div class="title">
+      <h1>Shorts Autopilot</h1>
+      <span id="status" class="status"></span>
+    </div>
+    <label class="switch big" data-i18n-title="masterHint">
+      <input type="checkbox" id="enabled"><span></span>
+    </label>
+  </header>
+
+  <main id="opts">
+    <section>
+      <div class="row col">
+        <span data-i18n="loopsLabel"></span>
+        <div class="seg" id="loops" role="radiogroup">
+          <button data-v="1">1×</button><button data-v="2">2×</button><button data-v="3">3×</button>
+        </div>
+      </div>
+      <div class="row col">
+        <span class="inline"><span data-i18n="delayLabel"></span> <b id="delayOut"></b></span>
+        <input type="range" id="delay" min="0" max="3" step="0.2">
+      </div>
+      <div class="row">
+        <span data-i18n="maxLabel"></span>
+        <select id="maxSec">
+          <option value="0" data-i18n="off"></option>
+          <option value="15" data-sec></option><option value="30" data-sec></option><option value="45" data-sec></option><option value="60" data-sec></option>
+        </select>
+      </div>
+    </section>
+
+    <section>
+      <div class="row">
+        <span><span data-i18n="adsLabel"></span><small data-i18n="adsHint"></small></span>
+        <label class="switch"><input type="checkbox" id="skipAds"><span></span></label>
+      </div>
+      <div class="row">
+        <span><span data-i18n="reelsLabel"></span><small data-i18n="reelsHint"></small></span>
+        <label class="switch"><input type="checkbox" id="reels"><span></span></label>
+      </div>
+      <div class="row">
+        <span><span data-i18n="pillLabel"></span><small data-i18n="pillHint2"></small></span>
+        <label class="switch"><input type="checkbox" id="pill"><span></span></label>
+      </div>
+      <div class="row">
+        <span><span data-i18n="breakLabel"></span><small data-i18n="breakHint"></small></span>
+        <select id="breakEvery">
+          <option value="0" data-i18n="off"></option>
+          <option value="10">10</option><option value="25">25</option><option value="50">50</option><option value="100">100</option>
+        </select>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="stat"><b id="today">0</b> <span data-i18n="todayLabel"></span></div>
+    <div class="links">
+      <a href="#" id="keys"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd></a>
+      <a href="https://github.com/morpheusadam/shorts-autopilot" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+  <script src="defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

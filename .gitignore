@@ -1,0 +1,5 @@
+__pycache__/
+*.zip
+*.crx
+*.pem
+.DS_Store

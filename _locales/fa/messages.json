@@ -1,0 +1,115 @@
+{
+ "extName": {
+  "message": "Shorts Autopilot"
+ },
+ "extDesc": {
+  "message": "شورتز یوتیوب بدون دست: هر شورت تموم شد، بعدی خودش پخش می‌شه. تکرار، شمارش معکوس، رد کردن تبلیغ، یادآور استراحت."
+ },
+ "cmdToggle": {
+  "message": "روشن / خاموش کردن اتوپایلوت"
+ },
+ "statusOn": {
+  "message": "اتوپایلوت روشنه"
+ },
+ "statusOff": {
+  "message": "متوقف"
+ },
+ "masterHint": {
+  "message": "روشن یا خاموش کردن اتوپایلوت"
+ },
+ "loopsLabel": {
+  "message": "هر شورت چند بار پخش بشه"
+ },
+ "delayLabel": {
+  "message": "مکث قبل از بعدی:"
+ },
+ "instant": {
+  "message": "فوری"
+ },
+ "maxLabel": {
+  "message": "سقف زمان هر شورت"
+ },
+ "off": {
+  "message": "خاموش"
+ },
+ "adsLabel": {
+  "message": "رد کردن شورت‌های تبلیغاتی"
+ },
+ "adsHint": {
+  "message": "تبلیغ‌ها خودکار رد می‌شن"
+ },
+ "pillLabel": {
+  "message": "دکمه روی صفحه"
+ },
+ "pillHint2": {
+  "message": "یه کلید کوچیک روی صفحه شورتز"
+ },
+ "breakLabel": {
+  "message": "یادآور استراحت"
+ },
+ "breakHint": {
+  "message": "بعد از این تعداد شورت مکث کن"
+ },
+ "todayLabel": {
+  "message": "شورت امروز"
+ },
+ "setShortcut": {
+  "message": "تعیین میانبر"
+ },
+ "pillOn": {
+  "message": "خودکار"
+ },
+ "pillOff": {
+  "message": "خودکار خاموش"
+ },
+ "pillHint": {
+  "message": "کلیک یا Alt+A برای روشن/خاموش · Esc روی همین شورت می‌مونه"
+ },
+ "breakTitle": {
+  "message": "یه استراحت کوچیک؟"
+ },
+ "breakBody": {
+  "message": "$COUNT$ شورت پشت هم دیدی. یه کش‌وقوس بیا، آب بخور، بعد اگه خواستی ادامه بده.",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "breakContinue": {
+  "message": "ادامه بده"
+ },
+ "breakStop": {
+  "message": "خاموش کن"
+ },
+ "secs": {
+  "message": "# ثانیه"
+ },
+ "reelsLabel": {
+  "message": "ظاهر ریلز"
+ },
+ "reelsHint": {
+  "message": "بزرگ‌ترین پخش‌کننده، منوی ساده کنار"
+ },
+ "railHome": {
+  "message": "خانه"
+ },
+ "railSearch": {
+  "message": "جست‌وجو"
+ },
+ "railReels": {
+  "message": "شورتز"
+ },
+ "railSubs": {
+  "message": "اشتراک‌ها"
+ },
+ "railYou": {
+  "message": "شما"
+ },
+ "railAuto": {
+  "message": "اتوپایلوت"
+ },
+ "searchPh": {
+  "message": "جست‌وجو در یوتیوب"
+ }
+}

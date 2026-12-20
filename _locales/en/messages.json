@@ -1,0 +1,115 @@
+{
+ "extName": {
+  "message": "Shorts Autopilot"
+ },
+ "extDesc": {
+  "message": "Hands-free YouTube Shorts: the next short plays by itself when one ends. Loops, countdown, ad skip, break reminders."
+ },
+ "cmdToggle": {
+  "message": "Turn autopilot on / off"
+ },
+ "statusOn": {
+  "message": "Autopilot is on"
+ },
+ "statusOff": {
+  "message": "Paused"
+ },
+ "masterHint": {
+  "message": "Turn autopilot on or off"
+ },
+ "loopsLabel": {
+  "message": "Play each short"
+ },
+ "delayLabel": {
+  "message": "Pause before next:"
+ },
+ "instant": {
+  "message": "instant"
+ },
+ "maxLabel": {
+  "message": "Max time per short"
+ },
+ "off": {
+  "message": "Off"
+ },
+ "adsLabel": {
+  "message": "Skip sponsored shorts"
+ },
+ "adsHint": {
+  "message": "Jump past ads automatically"
+ },
+ "pillLabel": {
+  "message": "On-page button"
+ },
+ "pillHint2": {
+  "message": "Small toggle on the Shorts page"
+ },
+ "breakLabel": {
+  "message": "Break reminder"
+ },
+ "breakHint": {
+  "message": "Pause after this many shorts"
+ },
+ "todayLabel": {
+  "message": "shorts today"
+ },
+ "setShortcut": {
+  "message": "Set shortcut"
+ },
+ "pillOn": {
+  "message": "Auto"
+ },
+ "pillOff": {
+  "message": "Auto off"
+ },
+ "pillHint": {
+  "message": "Click or Alt+A to toggle · Esc stays on this short"
+ },
+ "breakTitle": {
+  "message": "Time for a short break?"
+ },
+ "breakBody": {
+  "message": "You've watched $COUNT$ shorts in a row. Stretch, drink some water, then carry on if you like.",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "breakContinue": {
+  "message": "Keep watching"
+ },
+ "breakStop": {
+  "message": "Stop autopilot"
+ },
+ "secs": {
+  "message": "# s"
+ },
+ "reelsLabel": {
+  "message": "Reels look"
+ },
+ "reelsHint": {
+  "message": "Biggest player, clean side rail"
+ },
+ "railHome": {
+  "message": "Home"
+ },
+ "railSearch": {
+  "message": "Search"
+ },
+ "railReels": {
+  "message": "Shorts"
+ },
+ "railSubs": {
+  "message": "Subscriptions"
+ },
+ "railYou": {
+  "message": "You"
+ },
+ "railAuto": {
+  "message": "Autopilot"
+ },
+ "searchPh": {
+  "message": "Search YouTube"
+ }
+}
