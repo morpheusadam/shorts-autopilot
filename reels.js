@@ -52,6 +52,8 @@
     subs: [['rect', { x: 3, y: 8, width: 18, height: 13, rx: 3 }], ['path', { d: 'M5.5 5h13M8 2.5h8' }],
            ['path', { d: 'm10.4 11.6 4 2.9-4 2.9z', class: 'fill' }]],
     you: [['circle', { cx: 12, cy: 8.2, r: 4.2 }], ['path', { d: 'M4 20.6c.6-3.7 3.9-5.9 8-5.9s7.4 2.2 8 5.9' }]],
+    long: [['rect', { x: 2.5, y: 5, width: 19, height: 14, rx: 3.5 }], ['path', { d: 'm10 9.2 5 2.8-5 2.8z', class: 'fill' }]],
+    library: [['path', { d: 'M6 3.5h12a.5.5 0 0 1 .5.5v16.5L12 15.6l-6.5 4.9V4a.5.5 0 0 1 .5-.5z' }]],
     auto: [['path', { d: 'M13.2 2.8 5 13.6h6.2l-1 7.6 8.3-10.8h-6.2z' }]]
   };
   const host = el('div', { id: 'sa-rail' });
@@ -101,7 +103,8 @@
       nav{top:auto;right:0;width:auto;height:50px;flex-direction:row;justify-content:space-around;align-items:center;
         padding:0 4px;border-right:0;border-top:1px solid var(--line);gap:0}
       .brand,.spacer{display:none}
-      .item{width:auto;padding:0 12px;height:44px} .lbl{display:none}
+      .item{width:auto;padding:0 8px;height:44px} .lbl{display:none}
+      a.item[data-k=railYou]{display:none}
       .search{top:auto;bottom:62px;left:12px;width:calc(100vw - 24px)}
     }
     @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -117,18 +120,29 @@
   const searchBtn = el('button', { class: 'item', type: 'button', title: t('railSearch') }, [icon(ICONS.search), el('span', { class: 'lbl' }, [t('railSearch')])]);
   const autoBtn = el('button', { class: 'item auto', type: 'button', title: t('railAuto') + ' (Alt+A)' },
     [icon(ICONS.auto), el('span', { class: 'lbl' }, [t('railAuto')]), el('span', { class: 'badge' })]);
+  const libBtn = el('button', { class: 'item', type: 'button', title: t('railLibrary'), 'aria-expanded': 'false' },
+    [icon(ICONS.library), el('span', { class: 'lbl' }, [t('railLibrary')])]);
+  const library = SALibrary({ el, icon, t, onToggle: on => {
+    libBtn.setAttribute('aria-expanded', String(on));
+    if (on) panel.classList.remove('open'); else libBtn.focus({ preventScroll: true });
+  } });
+  css.textContent += library.css;
+  libBtn.addEventListener('click', () => library.toggle());
+  // back to long videos: the last one watched in this tab, else YouTube's home page
+  const LONG = 'sa-last-long';
+  const longLink = link('railLong', '/', 'long');
   const nav = el('nav', { 'aria-label': t('extName') }, [
-    brand, link('railHome', '/', 'home'), searchBtn, link('railReels', '/shorts', 'reels'),
+    brand, link('railHome', '/', 'home'), searchBtn, link('railReels', '/shorts', 'reels'), longLink, libBtn,
     link('railSubs', '/feed/subscriptions', 'subs'), autoBtn, el('span', { class: 'spacer' }), link('railYou', '/feed/you', 'you')
   ]);
   const input = el('input', { type: 'search', placeholder: t('searchPh'), 'aria-label': t('searchPh'), enterkeyhint: 'search' });
   const panel = el('form', { class: 'search', role: 'search' }, [input]);
-  root.append(css, defs, nav, panel);
+  root.append(css, defs, nav, panel, library.panel);
   document.documentElement.appendChild(host);
 
   searchBtn.addEventListener('click', () => {
     panel.classList.toggle('open');
-    if (panel.classList.contains('open')) input.focus();
+    if (panel.classList.contains('open')) { library.toggle(false); input.focus(); }
   });
   // keep YouTube's keyboard shortcuts (k, f, space…) away from the search box
   ['keydown', 'keyup', 'keypress'].forEach(ev => input.addEventListener(ev, e => {
@@ -150,7 +164,12 @@
       html.setAttribute('sa-reels', '');
     } else html.removeAttribute('sa-reels');
     host.style.display = on ? 'block' : 'none';
-    if (!on) { panel.classList.remove('open'); return; }
+    if (!on) {
+      panel.classList.remove('open'); library.toggle(false);
+      if (location.pathname === '/watch') sessionStorage.setItem(LONG, location.pathname + location.search);
+      return;
+    }
+    longLink.href = sessionStorage.getItem(LONG) || '/';
     host.toggleAttribute('dark', html.hasAttribute('dark'));
     autoBtn.setAttribute('aria-pressed', String(!!S.enabled));
     nav.querySelectorAll('a.item').forEach(a => {

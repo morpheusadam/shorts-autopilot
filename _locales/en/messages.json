@@ -111,5 +111,47 @@
  },
  "searchPh": {
   "message": "Search YouTube"
+ },
+ "railLong": {
+  "message": "Long videos"
+ },
+ "railLibrary": {
+  "message": "Library"
+ },
+ "libLiked": {
+  "message": "Liked"
+ },
+ "libSaved": {
+  "message": "Saved"
+ },
+ "libHistory": {
+  "message": "History"
+ },
+ "libShorts": {
+  "message": "Shorts"
+ },
+ "libVideos": {
+  "message": "Videos"
+ },
+ "libAll": {
+  "message": "All on YouTube"
+ },
+ "libRefresh": {
+  "message": "Refresh"
+ },
+ "libClose": {
+  "message": "Close"
+ },
+ "libLoading": {
+  "message": "Loading…"
+ },
+ "libEmpty": {
+  "message": "Nothing here yet."
+ },
+ "libError": {
+  "message": "Couldn't reach YouTube. Try Refresh."
+ },
+ "libSignedOut": {
+  "message": "Sign in to YouTube to see your lists."
  }
 }

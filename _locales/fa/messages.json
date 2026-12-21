@@ -111,5 +111,47 @@
  },
  "searchPh": {
   "message": "جست‌وجو در یوتیوب"
+ },
+ "railLong": {
+  "message": "ویدیوهای بلند"
+ },
+ "railLibrary": {
+  "message": "کتابخانه"
+ },
+ "libLiked": {
+  "message": "پسندیده‌ها"
+ },
+ "libSaved": {
+  "message": "ذخیره‌شده‌ها"
+ },
+ "libHistory": {
+  "message": "تاریخچه"
+ },
+ "libShorts": {
+  "message": "شورتز"
+ },
+ "libVideos": {
+  "message": "ویدیوها"
+ },
+ "libAll": {
+  "message": "همه در یوتیوب"
+ },
+ "libRefresh": {
+  "message": "تازه‌سازی"
+ },
+ "libClose": {
+  "message": "بستن"
+ },
+ "libLoading": {
+  "message": "در حال بارگذاری…"
+ },
+ "libEmpty": {
+  "message": "اینجا هنوز چیزی نیست."
+ },
+ "libError": {
+  "message": "به یوتیوب وصل نشد. دکمهٔ تازه‌سازی را بزن."
+ },
+ "libSignedOut": {
+  "message": "برای دیدن لیست‌ها وارد یوتیوب شو."
  }
 }
