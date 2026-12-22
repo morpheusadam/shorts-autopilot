@@ -108,3 +108,15 @@ The interface lives in closed shadow roots, so its styles and YouTube's do not m
 Screenshots show public videos from NASA's YouTube channels, used as sample content. This project is not affiliated with or endorsed by NASA, YouTube, Google or Instagram.
 
 [MIT](LICENSE)
+
+<!-- jala:footer:start -->
+---
+
+### Connect & support
+
+- Website: [bineret.com](https://bineret.com)
+- Telegram: [@Bineretweb](https://t.me/Bineretweb)
+- GitHub: [@morpheusadam](https://github.com/morpheusadam)
+
+If this project is useful to you, a star helps other people find it.
+<!-- jala:footer:end -->
